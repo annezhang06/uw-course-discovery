@@ -7,7 +7,7 @@ Information is scattered across the Academic Calendar, UW Flow, Reddit, and word
 ## MVP
 A web app that allows students to:
 - browse curated subsets of UW courses
-- see, and filter by, qualitative tags describing course structure and experience
+- see, and filter by, qualitative tags describing course structure and experience (e.g., teaching style, class size, assessment type)
 - find links to all official and community resources related to each course, all in one place
 - save courses to a personal "want to take" list with notes
 
